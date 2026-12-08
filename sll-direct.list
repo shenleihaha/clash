@@ -18,8 +18,8 @@ DOMAIN-SUFFIX,portablesubmarines.com
 DOMAIN-SUFFIX,citygrainla.com
 #DOMAIN-SUFFIX,maxthonimg.com
 #公司
-DOMAIN-SUFFIX,dan-marine.com
-DOMAIN-SUFFIX,dma-marine.com
+dan-marine.com
+dma-marine.com
 
 # 域名关键字匹配
 #DOMAIN-KEYWORD,
