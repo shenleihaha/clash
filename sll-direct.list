@@ -16,7 +16,7 @@ DOMAIN-SUFFIX,mxfast.com
 DOMAIN-SUFFIX,komiic.cc
 DOMAIN-SUFFIX,portablesubmarines.com
 DOMAIN-SUFFIX,citygrainla.com
-DOMAIN-SUFFIX,maxthonimg.com
+#DOMAIN-SUFFIX,maxthonimg.com
 #公司
 DOMAIN-SUFFIX,dan-marine.com
 DOMAIN-SUFFIX,dma-marine.com
