@@ -1,0 +1,18 @@
+payload:
+  # ==============================
+  # 完整域名匹配
+  # ==============================
+  - push.mxfast.com
+  - license.otoy.com
+  - auth.otoy.com
+  - api.otoy.com
+  - license.octanerender.com
+  - default.exp-tas.com
+
+  # ==============================
+  # 域名后缀匹配
+  # ==============================
+  - '+.otoy.com'
+  - '+.octanerender.com'
+  - '+.adobe.io'
+  - '+.adobestats.io'
