@@ -1,31 +1,30 @@
-payload:
-  # ==============================
-  # 完整域名匹配
-  # ==============================
-  - aae-sgsip001-18.asuscomm.com
-  - clash.razord.top
-  - yacd.haishan.me
+# ==============================
+# 完整域名匹配
+# ==============================
+- aae-sgsip001-18.asuscomm.com
+- clash.razord.top
+- yacd.haishan.me
 
-  # ==============================
-  # 个人自用域名
-  # ==============================
-  - '+.dababa.host'
-  - '+.masuit.net'
-  - '+.synology.com'
-  - '+.samsung.com'
-  - '+.maxthon.com'
-  - '+.mxfast.com'
-  - '+.komiic.cc'
-  - '+.portablesubmarines.com'
-  - '+.citygrainla.com'
+# ==============================
+# 个人自用域名
+# ==============================
+- '+.dababa.host'
+- '+.masuit.net'
+- '+.synology.com'
+- '+.samsung.com'
+- '+.maxthon.com'
+- '+.mxfast.com'
+- '+.komiic.cc'
+- '+.portablesubmarines.com'
+- '+.citygrainla.com'
 
-  # ==============================
-  # 公司域名
-  # ==============================
-  - '+.dan-marine.com'
-  - '+.dma-marine.com'
+# ==============================
+# 公司域名
+# ==============================
+- '+.dan-marine.com'
+- '+.dma-marine.com'
 
-  # ==============================
-  # 暂时禁用
-  # ==============================
-  # - '+.maxthonimg.com'
+# ==============================
+# 暂时禁用
+# ==============================
+# - '+.maxthonimg.com'
