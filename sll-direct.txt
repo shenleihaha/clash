@@ -20,6 +20,3 @@ payload:
 #公司
   - '+.dan-marine.com'
   - '+.dma-marine.com'
-
-# 域名关键字匹配
-#DOMAIN-KEYWORD,
