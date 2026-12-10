@@ -14,7 +14,7 @@ payload:
   - '+.synology.com'
   - '+.samsung.com'
   - '+.maxthon.com'
-  - '+.mxfast.com'
+#  - '+.mxfast.com'
   - '+.komiic.cc'
   - '+.portablesubmarines.com'
   - '+.citygrainla.com'
