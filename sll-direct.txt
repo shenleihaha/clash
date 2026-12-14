@@ -5,6 +5,7 @@ payload:
   - aae-sgsip001-18.asuscomm.com
   - clash.razord.top
   - yacd.haishan.me
+  - push2.mxfast.com
 
   # ==============================
   # 个人自用域名
