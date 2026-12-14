@@ -2,16 +2,10 @@ payload:
   # ==============================
   # 完整域名匹配
   # ==============================
-  - license.otoy.com
-  - auth.otoy.com
-  - api.otoy.com
-  - license.octanerender.com
-  - default.exp-tas.com
+#  - license.otoy.com
 
   # ==============================
   # 域名后缀匹配
   # ==============================
-  - '+.otoy.com'
-  - '+.octanerender.com'
   - '+.adobe.io'
   - '+.adobestats.io'
