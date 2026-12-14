@@ -2,7 +2,6 @@ payload:
   # ==============================
   # 完整域名匹配
   # ==============================
-  - push.mxfast.com
   - license.otoy.com
   - auth.otoy.com
   - api.otoy.com
