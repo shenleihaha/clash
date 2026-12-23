@@ -19,6 +19,8 @@ payload:
   - '+.komiic.cc'
   - '+.portablesubmarines.com'
   - '+.citygrainla.com'
+  - '+.wenku8.net'
+  wenku8.net
 
   # ==============================
   # 公司域名
